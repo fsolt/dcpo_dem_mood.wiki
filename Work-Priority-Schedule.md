@@ -3,9 +3,6 @@
 - [ ] [Issue 25: Consider Including 2020 Data?](https://github.com/fsolt/dcpo_dem_mood/issues/25)
 
 - [ ] [Issue 16: Measurement Error in Other Variables (Especially V-Dem)](https://github.com/fsolt/dcpo_dem_mood/issues/16)
-1. - [ ] V-Dem democracy scores
-1. - [ ] corruption scores
-1. - [ ] more?
 
 
 ## Revise/Extend Analyses
