@@ -21,7 +21,7 @@ Priorities, roughly, top to bottom
 
 
 ## Revise Text/Appendices
-- [ ] [Issue 17: Incorporating Error by Multiple Overimputation (Methodological Citations Needed](https://github.com/fsolt/dcpo_dem_mood/issues/17) @fsolt
+- [ ] [Issue 17: Incorporating Error by Multiple Overimputation (Methodological Citations Needed)](https://github.com/fsolt/dcpo_dem_mood/issues/17) @fsolt
 
 - [ ] [Issue 18: Validity of DCPO](https://github.com/fsolt/dcpo_dem_mood/issues/18) @fsolt @Tyhcass @sammo3182
 
