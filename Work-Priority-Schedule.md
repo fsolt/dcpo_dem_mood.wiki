@@ -2,7 +2,7 @@ Priorities, roughly, top to bottom
 
 ## Finalize Data
 
-- [ ] [Issue 25: Consider Including 2020 Data?](https://github.com/fsolt/dcpo_dem_mood/issues/25) @Tyhcass @sammo3182
+- [X] [Issue 25: Consider Including 2020 Data?](https://github.com/fsolt/dcpo_dem_mood/issues/25) @Tyhcass @sammo3182
 
 - [ ] [Issue 16: Measurement Error in Other Variables (Especially V-Dem)](https://github.com/fsolt/dcpo_dem_mood/issues/16) @Tyhcass
 
