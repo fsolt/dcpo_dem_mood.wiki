@@ -9,7 +9,7 @@ Priorities, roughly, top to bottom
 
 ## Revise/Extend Analyses
 
-- [ ] [Issue 18: Validity of DCPO](https://github.com/fsolt/dcpo_dem_mood/issues/18) @fsolt @Tyhcass @sammo3182
+- [X] [Issue 18: Validity of DCPO](https://github.com/fsolt/dcpo_dem_mood/issues/18) @fsolt @Tyhcass @sammo3182
 
 - [ ] [Issue 16: Measurement Error in Other Variables (Especially V-Dem)](https://github.com/fsolt/dcpo_dem_mood/issues/16) @sammo3182
 
