@@ -13,7 +13,7 @@ Priorities, roughly, top to bottom
 
 - [ ] [Issue 16: Measurement Error in Other Variables (Especially V-Dem)](https://github.com/fsolt/dcpo_dem_mood/issues/16) @sammo3182 2 June
 
-- [ ] [Issue 24: Explain Null Results for Lagged DV in Fig 2](https://github.com/fsolt/dcpo_dem_mood/issues/24) @fsolt 2 June
+- [ ] [Issue 24: Explain Null Results for Lagged DV in Fig 2](https://github.com/fsolt/dcpo_dem_mood/issues/24) @fsolt 2 June (confirm bug-free)
 
 - [X] [Issue 22: Incorporate Claassen's Alternate Specifications in Appendix](https://github.com/fsolt/dcpo_dem_mood/issues/22) @sammo3182 
 
